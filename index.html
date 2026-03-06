@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Press+Start+2P&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  
+  <title>Frontend Mentor | Conference ticket generator</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <!-- <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style> -->
+  <style type="text/tailwindcss">
+    </style>
+</head>
+<body>
+
+    <main>
+
+      <div>
+
+        <div class="bg-[url(/assets/images/background-desktop.png)] relative bg-cover bg-no-repeat w-full font-[Inconsolata] h-screen  flex flex-col items-center text-white">
+          <img src="/assets/images/logo-full.svg" alt="" class="my-5">
+
+          <div class="ticket-container z-10">
+            <h1 class="font-bold text-4xl my-4 text-center max-w-lg">
+            Your Journey To Coding Conf 2025 Starts Here!
+          </h1>
+          <p class="text-gray-500">Secure your spot at next year's biggest coding conference</p>
+  
+          <form action="" class="flex flex-col my-2 z-10">
+            <h3>Upload Avatar</h3>
+            <label for="uploadAvatar" class="border-dashed border border-gray-600 my-2 p-4 flex items-center flex-col justify-center rounded-xl gap-1">
+              <div class="avatar-preview flex flex-col items-center">
+               <img src="/assets/images/icon-upload.svg" alt="" class="bg-gray-700 rounded-xl p-2">
+                <p>Drag and drop or click to upload</p>
+                </div>
+              </label >
+              <input type="file" accept="image/png, image/jpeg" id="uploadAvatar" hidden>
+            <span class="text-gray-600 text-sm flex gap-1">
+              <img src="/assets/images/icon-info.svg" alt=""> Upload your photo (JPG or PNG, max size: 500KB).
+            </span>
+  
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" class="bg-[rgba(225,225,225,0.04)] text-gray-500 rounded-xl my-2 border p-2 border-gray-600 active:bg-none">
+  
+            <label for="email">Email Address</label>
+            <input type="email" placeholder="example@email.com" id="email" class="bg-[rgba(225,225,225,0.04))] rounded-xl text-gray-500 my-2 border p-2 border-gray-600">
+  
+            <label for="github">GitHub Username</label>
+            <input type="text" id="github" placeholder="@yourusername" class="bg-[rgba(225,225,225,0.04)] rounded-xl border text-gray-500 my-2 p-2 border-gray-600 text">
+  
+            <button type="submit" id="submitBtn" class="bg-[hsl(7,88%,67%)] text-[hsl(248,70%,10%)] font-bold rounded-lg my-3 p-2">Generate My Ticket</button>
+          </form>
+  
+          </div>
+  
+          
+  
+        </div>
+        <img src="/assets/images/pattern-squiggly-line-top.svg" class="absolute top-2 right-0 z-0" alt="">
+        <img src="/assets/images/pattern-squiggly-line-bottom-desktop.svg" class="absolute bottom-0 -left-5 z-0 pointer-event-none" alt="">
+        
+      </div>
+
+    </main>      
+
+  <!-- Form starts -->
+
+  <!-- Your Journey to Coding Conf 2025 Starts Here!
+
+  Secure your spot at next year's biggest coding conference.
+
+  Upload Avatar
+  Drag and drop or click to upload
+  Upload your photo (JPG or PNG, max size: 500KB).
+
+  Full Name
+
+  Email Address
+  example@email.com
+
+  GitHub Username
+  @yourusername
+
+  Generate My Ticket -->
+
+  <!-- Form ends -->
+
+  <!-- Generated tickets starts -->
+
+  <!-- Congrats, Full Name! Your ticket is ready.-->
+
+  <!-- We've emailed your ticket to Email Address and will send updates in the run up to the event. -->
+
+  <!-- Coding Conf
+  Jan 31, 2025 / Austin, TX --> 
+
+  <!-- Generated tickets ends -->
+  
+  <!-- <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div> -->
+</body>
+<script src="script.js"></script>
+</html>
