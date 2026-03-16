@@ -38,7 +38,7 @@ uploadAvatar.addEventListener("change", (e) => {
     avatarURL = "";
     uploadAvatar.value = "";
     avatarPreview.innerHTML = `
-      <img src="/assets/images/icon-upload.svg" alt="" class="bg-gray-700 rounded-xl p-2">
+      <img src="./assets/images/icon-upload.svg" alt="" class="bg-gray-700 rounded-xl p-2">
       <p>Drag and drop or click to upload</p>
     `;
   });
@@ -77,15 +77,15 @@ form.addEventListener("submit", (e) => {
         <p class="text-gray-500 text-center text-sm mb-4">
           We've emailed your ticket to <span class="ticket-email text-[hsl(7,86%,67%)]">${emailValue}</span> and will send updates in the run up to the event.
         </p>
-        <div class="ticket p-4 bg-[url(/assets/images/pattern-ticket.svg)] bg-contain bg-no-repeat w-full mt-6 mb-10">
-          <img src="/assets/images/logo-full.svg" alt="">
+        <div class="ticket p-4 bg-[url(./assets/images/pattern-ticket.svg)] bg-contain bg-no-repeat w-full mt-6 mb-10">
+          <img src="./assets/images/logo-full.svg" alt="">
           <p>Date</p>
           <div class="flex gap-4 py-4 items-center">
-            <img src="${avatarURL || '/assets/images/image-avatar.jpg'}" alt="Avatar" class="rounded-xl size-20">
+            <img src="${avatarURL || './assets/images/image-avatar.jpg'}" alt="Avatar" class="rounded-xl size-20">
             <div class="flex flex-col gap-1">
               <h2 class="ticket-fullname text-lg">${nameValue}</h2>
               <div class="flex gap-2 items-center">
-                <img src="/assets/images/icon-github.svg" alt="">
+                <img src="./assets/images/icon-github.svg" alt="">
                 <span class="ticket-github text-gray-600">${githubValue}</span>
               </div>
             </div>
